@@ -25,14 +25,14 @@ setup(
     url=about["__url__"],
     packages=["milwrap"],
     include_package_data=True,
-    python_requires=">=3.7.*",
+    python_requires=">=3.11",
     install_requires=["numpy", "pandas", "scikit-learn"],
     license=about["__license__"],
     zip_safe=False,
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",
-        "Programming Language :: Python :: 3.7",
+        "Programming Language :: Python :: 3.11",
     ],
     keywords="machine learning",
 )
