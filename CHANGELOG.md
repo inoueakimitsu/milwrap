@@ -1,3 +1,15 @@
+## 0.3.0
+
+Pending release.
+
+### Breaking Changes
+
+- Drop Python 3.10 support. milwrap now requires Python 3.11 or newer. Version 0.2.0 remains available for Python 3.10.
+
+### Fix
+
+- Refresh the Poetry lockfile, including an update to the development dependency filelock (4.3.2).
+
 ## 0.2.0 (2025-01-24)
 
 ### Feat

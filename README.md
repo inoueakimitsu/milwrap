@@ -15,9 +15,13 @@ This wraps single instance learning algorithms so that they can be fitted to dat
 
 ## Installation
 
+milwrap 0.3.0 requires Python 3.11 or newer. CI runs the test suite on Python 3.11.
+
 ```bash
-pip install milwrap
+python -m pip install milwrap
 ```
+
+For Python 3.10, install the last compatible release with `python -m pip install "milwrap==0.2.0"`.
 
 ## Usage
 

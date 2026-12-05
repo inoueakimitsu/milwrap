@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "milwrap"
-version = "0.2.0"
+version = "0.3.0"
 description = "milwrap - multiple instane meta-learner that can use any supervised-learning algorithms."
 authors = ["Akimitsu Inoue <akimitsu.inoue@gmail.com>"]
 license = "MIT"
